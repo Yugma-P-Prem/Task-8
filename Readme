@@ -1,0 +1,38 @@
+# VPN Privacy Project (Windscribe)
+
+## Objective
+To understand how a VPN protects user privacy and secures internet communication by masking IP address and encrypting traffic.
+
+## Tool Used
+Windscribe VPN (Free Version)
+
+## Steps Performed
+1. Installed Windscribe VPN on Windows system.
+2. Checked public IP address before connecting to VPN using whatismyipaddress.com.
+3. Connected to Windscribe VPN using a free server location.
+4. Verified IP address after VPN connection.
+5. Compared browsing behavior with and without VPN.
+
+## Observations
+- IP address changed after VPN connection.
+- Internet traffic was routed through VPN server.
+- Browsing speed was slightly slower when VPN was enabled.
+
+## Key Concepts Learned
+- VPN encrypts internet traffic.
+- VPN hides real IP address.
+- VPN uses tunneling protocols like OpenVPN and WireGuard.
+- VPN improves privacy on public networks.
+
+## Benefits of VPN
+- Protects user data from attackers.
+- Hides real IP address.
+- Secures communication over public WiFi.
+
+## Limitations of VPN
+- Does not guarantee complete anonymity.
+- Can reduce internet speed.
+- Does not protect against phishing or malware.
+
+## Conclusion
+This project demonstrated the working of a VPN and its role in improving privacy and secure communication.
